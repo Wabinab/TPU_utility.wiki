@@ -1,4 +1,4 @@
-## 0.1.0
+# 0.1.0
 First initial version released. 
 - Support for Colab and Kaggle. 
 - Make it pip installable. 
